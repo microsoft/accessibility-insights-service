@@ -62,6 +62,7 @@
                 },
                 "supportsHttpsTrafficOnly": true,
                 "allowSharedKeyAccess": false,
+                "allowBlobPublicAccess": false,
                 "encryption": {
                     "services": {
                         "file": {
