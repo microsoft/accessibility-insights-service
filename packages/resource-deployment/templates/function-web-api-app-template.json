@@ -108,7 +108,7 @@
                 "clientAffinityEnabled": false,
                 "siteConfig": {
                     "numberOfWorkers": 1,
-                    "nodeVersion": "~20",
+                    "nodeVersion": "~24",
                     "minTlsVersion": "1.2",
                     "alwaysOn": true,
                     "http20Enabled": false,
@@ -125,7 +125,7 @@
                         },
                         {
                             "name": "WEBSITE_NODE_DEFAULT_VERSION",
-                            "value": "~20"
+                            "value": "~24"
                         },
                         {
                             "name": "AzureWebJobsStorage__accountName",

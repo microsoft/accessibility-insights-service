@@ -28,7 +28,7 @@
         "@types/dotenv": "^8.2.3",
         "@types/jest": "^29.5.12",
         "@types/lodash": "^4.17.25",
-        "@types/node": "^20.14.9",
+        "@types/node": "^24.19.4",
         "@types/sha.js": "^2.4.4",
         "azure-functions-core-tools": "^4.x",
         "copy-webpack-plugin": "^14.0.0",

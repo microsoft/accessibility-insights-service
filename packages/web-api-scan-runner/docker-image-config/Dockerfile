@@ -3,7 +3,7 @@
 
 FROM mcr.microsoft.com/windows/servercore:ltsc2025-amd64
 
-ENV NODE_VERSION 20.15.0
+ENV NODE_VERSION 24.23.0
 ENV USER_KEY=
 
 WORKDIR /app

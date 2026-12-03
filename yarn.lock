@@ -4517,12 +4517,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:^20.14.9":
-  version: 20.14.9
-  resolution: "@types/node@npm:20.14.9"
+"@types/node@npm:^24.19.4":
+  version: 24.19.4
+  resolution: "@types/node@npm:24.19.4::__archiveUrl=https%3A%2F%2Fms-feed-25.pkgs.visualstudio.com%2F1es-public%2F_packaging%2Fnpm-public%2Fnpm%2Fregistry%2F%40types%2Fnode%2F-%2Fnode-24.19.4.tgz"
   dependencies:
-    undici-types: "npm:~5.26.4"
-  checksum: 10/f313b06c79be92f5d3541159ef813b9fc606941f951ecf826e940658c6d4952755ca2f06277b746326cef0697ed79a04676ecde053d32e1121b3352c8168d2e9
+    undici-types: "npm:>=7.24.0 <7.24.7"
+  checksum: 10/90981db59db96ea77cddcbd044de244e17f5c063e32ee303d396ae0af48c8e69a4004711b337f611ad9f47937b59fa5efe3130c94a7d9d3f58b5193f4889b66f
   languageName: node
   linkType: hard
 
@@ -5263,7 +5263,7 @@ __metadata:
     "@types/jest": "npm:^29.5.12"
     "@types/leveldown": "npm:^4.0.6"
     "@types/levelup": "npm:^5.1.5"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/normalize-path": "npm:^3.0.2"
     "@types/puppeteer": "npm:^7.0.4"
     accessibility-insights-report: "npm:7.7.0"
@@ -5329,7 +5329,7 @@ __metadata:
     "@types/escape-html": "npm:^1.0.4"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/normalize-path": "npm:^3.0.2"
     "@types/puppeteer": "npm:^7.0.4"
     "@types/table": "npm:^6.3.2"
@@ -5384,7 +5384,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "accessibility-insights-service@workspace:."
   dependencies:
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@typescript-eslint/eslint-plugin": "npm:^7.15.0"
     "@typescript-eslint/eslint-plugin-tslint": "npm:^7.0.2"
     "@typescript-eslint/parser": "npm:^8.68.0"
@@ -5992,7 +5992,7 @@ __metadata:
     "@axe-core/puppeteer": "npm:4.11.2"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/puppeteer": "npm:^7.0.4"
     axe-core: "npm:4.11.3"
     cpy-cli: "npm:^7.0.0"
@@ -6024,7 +6024,7 @@ __metadata:
     "@types/fingerprint-generator": "npm:1.0.0"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     accessibility-insights-report: "npm:7.7.0"
     axe-core: "npm:4.11.3"
     common: "workspace:*"
@@ -7080,7 +7080,7 @@ __metadata:
     "@sindresorhus/fnv1a": "npm:^2.0.1"
     "@types/convict": "npm:^6.1.6"
     "@types/jest": "npm:^29.5.12"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/normalize-path": "npm:^3.0.2"
     "@types/sha.js": "npm:^2.4.4"
     convict: "npm:^6.2.5"
@@ -7972,7 +7972,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     copy-webpack-plugin: "npm:^14.0.0"
     fork-ts-checker-webpack-plugin: "npm:^9.0.2"
     jest: "npm:^29.7.0"
@@ -9536,7 +9536,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     azure-services: "workspace:*"
     chai: "npm:^4.3.7"
     common: "workspace:*"
@@ -10226,7 +10226,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     chai: "npm:^4.3.7"
     common: "workspace:*"
     copy-webpack-plugin: "npm:^14.0.0"
@@ -12569,7 +12569,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     applicationinsights: "npm:^3.15.1"
     common: "workspace:*"
     dotenv: "npm:^17.2.1"
@@ -14344,7 +14344,7 @@ __metadata:
   dependencies:
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/puppeteer": "npm:^7.0.4"
     common: "workspace:*"
     inversify: "npm:^6.0.1"
@@ -14374,7 +14374,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     applicationinsights: "npm:^3.15.1"
     azure-services: "workspace:*"
     common: "workspace:*"
@@ -14413,7 +14413,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/puppeteer": "npm:^7.0.4"
     "@types/yargs": "npm:^17.0.33"
     applicationinsights: "npm:^3.15.1"
@@ -15036,7 +15036,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     applicationinsights: "npm:^3.15.1"
     azure-services: "workspace:*"
     common: "workspace:*"
@@ -15075,7 +15075,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/puppeteer": "npm:^7.0.4"
     "@types/yargs": "npm:^17.0.33"
     applicationinsights: "npm:^3.15.1"
@@ -15622,7 +15622,7 @@ __metadata:
     "@azure/identity": "npm:^4.13.2"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/pidusage": "npm:^2.0.5"
     "@types/puppeteer": "npm:^7.0.4"
     axe-core: "npm:4.11.3"
@@ -15812,7 +15812,7 @@ __metadata:
     "@azure/storage-blob": "npm:12.32.0"
     "@crawlee/puppeteer": "npm:^3.17.0"
     "@types/jest": "npm:^29.5.12"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/node-fetch": "npm:^2.6.12"
     "@types/puppeteer": "npm:^7.0.4"
     "@types/sha.js": "npm:^2.4.4"
@@ -16336,7 +16336,7 @@ __metadata:
   resolution: "storage-documents@workspace:packages/storage-documents"
   dependencies:
     "@types/jest": "npm:^29.5.12"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     axe-result-converter: "workspace:*"
     common: "workspace:*"
     inversify: "npm:^6.0.1"
@@ -17513,7 +17513,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici-types@npm:~5.26.4, undici-types@npm:~8.3.0":
+"undici-types@npm:>=7.24.0 <7.24.7":
+  version: 7.24.6
+  resolution: "undici-types@npm:7.24.6::__archiveUrl=https%3A%2F%2Fms-feed-25.pkgs.visualstudio.com%2F1es-public%2F_packaging%2Fnpm-public%2Fnpm%2Fregistry%2Fundici-types%2F-%2Fundici-types-7.24.6.tgz"
+  checksum: 10/defc9538b952e3c15b8526596c591f7c1f0c7605ad27a2b7feddbea7ef2e3003f3eda2cdb051a3cb1a2185e3893100fd9cb925c799db99d48131ea63b5233d10
+  languageName: node
+  linkType: hard
+
+"undici-types@npm:~8.3.0":
   version: 8.3.0
   resolution: "undici-types@npm:8.3.0"
   checksum: 10/6681d2837ac75a75ac1cc46090aa2b8ddc7c6b8ecc295a6cdb06838752a730da3d8afeecf05e5ab7903160eafad3a8b6ffa1927e5ded260590f4d4fef18646d5
@@ -17698,7 +17705,7 @@ __metadata:
     "@types/got": "npm:^9.6.11"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     azure-services: "workspace:*"
     common: "workspace:*"
     forever-agent: "npm:^0.6.1"
@@ -17727,7 +17734,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     applicationinsights: "npm:^3.15.1"
     azure-services: "workspace:*"
     common: "workspace:*"
@@ -17802,7 +17809,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/puppeteer": "npm:^7.0.4"
     "@types/sha.js": "npm:^2.4.4"
     "@types/yargs": "npm:^17.0.33"
@@ -17859,7 +17866,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     applicationinsights: "npm:^3.15.1"
     azure-services: "workspace:*"
     common: "workspace:*"
@@ -17898,7 +17905,7 @@ __metadata:
     "@types/got": "npm:^9.6.11"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/puppeteer": "npm:^7.0.4"
     "@types/sha.js": "npm:^2.4.4"
     "@types/yargs": "npm:^17.0.33"
@@ -17941,7 +17948,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/sha.js": "npm:^2.4.4"
     applicationinsights: "npm:^3.15.1"
     azure-functions-core-tools: "npm:^4.x"
@@ -17980,7 +17987,7 @@ __metadata:
     "@types/dotenv": "npm:^8.2.3"
     "@types/jest": "npm:^29.5.12"
     "@types/lodash": "npm:^4.17.25"
-    "@types/node": "npm:^20.14.9"
+    "@types/node": "npm:^24.19.4"
     "@types/sha.js": "npm:^2.4.4"
     applicationinsights: "npm:^3.15.1"
     azure-functions-core-tools: "npm:^4.x"

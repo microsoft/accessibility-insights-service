@@ -31,7 +31,7 @@
         "@types/escape-html": "^1.0.4",
         "@types/jest": "^29.5.12",
         "@types/lodash": "^4.17.25",
-        "@types/node": "^20.14.9",
+        "@types/node": "^24.19.4",
         "@types/normalize-path": "^3.0.2",
         "@types/puppeteer": "^7.0.4",
         "@types/table": "^6.3.2",
@@ -103,6 +103,6 @@
         "ai-scan": "dist/ai-scan-cli.js"
     },
     "engines": {
-        "node": ">=20"
+        "node": ">=24"
     }
 }
