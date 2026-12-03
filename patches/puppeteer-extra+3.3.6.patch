@@ -1,0 +1,13 @@
+diff --git a/node_modules/puppeteer-extra/dist/index.d.ts b/node_modules/puppeteer-extra/dist/index.d.ts
+index 19c667e..37d7f6f 100644
+--- a/node_modules/puppeteer-extra/dist/index.d.ts
++++ b/node_modules/puppeteer-extra/dist/index.d.ts
+@@ -96,7 +96,7 @@ export declare class PuppeteerExtra implements VanillaPuppeteer {
+      */
+     defaultArgs(options?: Parameters<VanillaPuppeteer['defaultArgs']>[0]): ReturnType<VanillaPuppeteer['defaultArgs']>;
+     /** Path where Puppeteer expects to find bundled Chromium. */
+-    executablePath(): string;
++    executablePath(): ReturnType<VanillaPuppeteer['executablePath']>;
+     /**
+      * This methods attaches Puppeteer to an existing Chromium instance.
+      *

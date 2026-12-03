@@ -56,7 +56,7 @@ describe(SiteCrawlerEngine, () => {
         authenticatorMock = Mock.ofType<Authenticator>();
         puppeteerMock = Mock.ofType<typeof Puppeteer>();
 
-        puppeteerMock.setup((o) => o.executablePath()).returns(() => 'executablePath');
+        puppeteerMock.setup((o) => o.executablePath()).returns(() => Promise.resolve('executablePath'));
 
         crawlerRunOptions = {
             localOutputDir: 'localOutputDir',
@@ -110,6 +110,7 @@ describe(SiteCrawlerEngine, () => {
             crawlerFactoryMock.object,
             authenticatorFactoryMock.object,
             crawlerConfigurationMock.object,
+            puppeteerMock.object,
         );
     });
 
