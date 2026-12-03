@@ -102,6 +102,7 @@
                 "siteConfig": {
                     "numberOfWorkers": 1,
                     "nodeVersion": "~24",
+                    "use32BitWorkerProcess": false,
                     "minTlsVersion": "1.2",
                     "alwaysOn": true,
                     "http20Enabled": false,
