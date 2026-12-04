@@ -28,6 +28,9 @@ module.exports = {
 
     moduleDirectories: ['node_modules'],
     moduleFileExtensions: ['ts', 'js', 'json'],
+    moduleNameMapper: {
+        '^puppeteer$': require.resolve('./jest-puppeteer-shim.js'),
+    },
 
     transform: {
         '^.+\\.(ts)$': [

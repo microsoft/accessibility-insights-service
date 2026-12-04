@@ -86,7 +86,7 @@ export class WebDriver {
         const browserLaunchOptions = this.createLaunchOptions(options);
         this.browser = await this.puppeteerExtra.launch({
             ...browserLaunchOptions,
-            executablePath: options?.browserExecutablePath ?? Puppeteer.executablePath(),
+            executablePath: options?.browserExecutablePath ?? (await Puppeteer.executablePath()),
         });
 
         // Close all pages except default page to release resources

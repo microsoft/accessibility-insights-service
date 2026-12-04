@@ -58,7 +58,7 @@ export class SiteCrawlerEngine implements CrawlerEngine {
                         ...windowSize,
                         deviceScaleFactor: 1,
                     },
-                    executablePath: crawlerRunOptions.chromePath ?? this.puppeteer.executablePath(),
+                    executablePath: crawlerRunOptions.chromePath ?? (await this.puppeteer.executablePath()),
                 },
             },
             browserPoolOptions: {
