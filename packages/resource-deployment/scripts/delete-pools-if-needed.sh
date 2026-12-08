@@ -93,6 +93,36 @@ function checkIfPoolConfigOutdated() {
     if [[ ${poolConfigOutdated} == "true" ]]; then
         return
     fi
+
+    checkIfPoolAutoOSUpgradeEnabled "${poolId}"
+    if [[ ${poolConfigOutdated} == "true" ]]; then
+        return
+    fi
+}
+
+function checkIfPoolAutoOSUpgradeEnabled() {
+    local poolId=$1
+    local autoOSUpgradeEnabled
+
+    # The pool upgrade policy can be set only at pool creation time
+    autoOSUpgradeEnabled=$(
+        az resource show \
+            --resource-group "${resourceGroupName}" \
+            --namespace Microsoft.Batch \
+            --parent "batchAccounts/${batchAccountName}" \
+            --resource-type pools \
+            --name "${poolId}" \
+            --api-version 2024-02-01 \
+            --query "properties.upgradePolicy.automaticOSUpgradePolicy.enableAutomaticOSUpgrade" \
+            -o tsv
+    )
+
+    if [[ $(echo "${autoOSUpgradeEnabled}" | tr '[:upper:]' '[:lower:]') != "true" ]]; then
+        echo "Automatic OS image upgrade is not enabled for Batch pool ${poolId}. Batch pool must be deleted to perform update."
+        poolConfigOutdated=true
+    else
+        echo "Automatic OS image upgrade is enabled for Batch pool ${poolId}."
+    fi
 }
 
 function checkPoolConfigs() {

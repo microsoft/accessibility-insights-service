@@ -161,7 +161,16 @@
         "keyVaultUrl": "[concat('https://', parameters('keyVault'), '.vault.azure.net/')]",
         "onDemandUrlScanPoolName": "on-demand-url-scan-pool",
         "onDemandScanRequestPoolName": "on-demand-scan-request-pool",
-        "privacyScanPoolName": "privacy-scan-pool"
+        "privacyScanPoolName": "privacy-scan-pool",
+        "poolUpgradePolicy": {
+            "mode": "Automatic",
+            "automaticOSUpgradePolicy": {
+                "enableAutomaticOSUpgrade": true,
+                "osRollingUpgradeDeferral": true,
+                "disableAutomaticRollback": false,
+                "useRollingUpgradePolicy": false
+            }
+        }
     },
     "resources": [
         {
@@ -238,6 +247,7 @@
                         "resizeTimeout": "PT15M"
                     }
                 },
+                "upgradePolicy": "[variables('poolUpgradePolicy')]",
                 "startTask": {
                     "commandLine": "powershell.exe pool-startup.ps1",
                     "environmentSettings": [
@@ -314,6 +324,7 @@
                         "resizeTimeout": "PT15M"
                     }
                 },
+                "upgradePolicy": "[variables('poolUpgradePolicy')]",
                 "startTask": {
                     "commandLine": "powershell.exe pool-startup.ps1",
                     "environmentSettings": [
@@ -390,6 +401,7 @@
                         "resizeTimeout": "PT15M"
                     }
                 },
+                "upgradePolicy": "[variables('poolUpgradePolicy')]",
                 "startTask": {
                     "commandLine": "powershell.exe pool-startup.ps1",
                     "environmentSettings": [
