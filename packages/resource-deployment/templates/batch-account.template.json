@@ -218,7 +218,7 @@
                         "imageReference": {
                             "publisher": "microsoftwindowsserver",
                             "offer": "windowsserver",
-                            "sku": "2025-datacenter-smalldisk-g2",
+                            "sku": "2025-datacenter-smalldisk",
                             "version": "latest"
                         },
                         "nodeAgentSkuId": "batch.node.windows amd64",
@@ -295,7 +295,7 @@
                         "imageReference": {
                             "publisher": "microsoftwindowsserver",
                             "offer": "windowsserver",
-                            "sku": "2025-datacenter-smalldisk-g2",
+                            "sku": "2025-datacenter-smalldisk",
                             "version": "latest"
                         },
                         "nodeAgentSkuId": "batch.node.windows amd64",
@@ -372,7 +372,7 @@
                         "imageReference": {
                             "publisher": "microsoftwindowsserver",
                             "offer": "windowsserver",
-                            "sku": "2025-datacenter-smalldisk-g2",
+                            "sku": "2025-datacenter-smalldisk",
                             "version": "latest"
                         },
                         "nodeAgentSkuId": "batch.node.windows amd64",
