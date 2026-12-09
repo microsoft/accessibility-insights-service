@@ -161,7 +161,16 @@
         "keyVaultUrl": "[concat('https://', parameters('keyVault'), '.vault.azure.net/')]",
         "onDemandUrlScanPoolName": "on-demand-url-scan-pool",
         "onDemandScanRequestPoolName": "on-demand-scan-request-pool",
-        "privacyScanPoolName": "privacy-scan-pool"
+        "privacyScanPoolName": "privacy-scan-pool",
+        "poolUpgradePolicy": {
+            "mode": "Automatic",
+            "automaticOSUpgradePolicy": {
+                "enableAutomaticOSUpgrade": true,
+                "osRollingUpgradeDeferral": true,
+                "disableAutomaticRollback": false,
+                "useRollingUpgradePolicy": false
+            }
+        }
     },
     "resources": [
         {
@@ -209,7 +218,7 @@
                         "imageReference": {
                             "publisher": "microsoftwindowsserver",
                             "offer": "windowsserver",
-                            "sku": "2025-datacenter-smalldisk-g2",
+                            "sku": "2025-datacenter-smalldisk",
                             "version": "latest"
                         },
                         "nodeAgentSkuId": "batch.node.windows amd64",
@@ -238,6 +247,7 @@
                         "resizeTimeout": "PT15M"
                     }
                 },
+                "upgradePolicy": "[variables('poolUpgradePolicy')]",
                 "startTask": {
                     "commandLine": "powershell.exe pool-startup.ps1",
                     "environmentSettings": [
@@ -285,7 +295,7 @@
                         "imageReference": {
                             "publisher": "microsoftwindowsserver",
                             "offer": "windowsserver",
-                            "sku": "2025-datacenter-smalldisk-g2",
+                            "sku": "2025-datacenter-smalldisk",
                             "version": "latest"
                         },
                         "nodeAgentSkuId": "batch.node.windows amd64",
@@ -314,6 +324,7 @@
                         "resizeTimeout": "PT15M"
                     }
                 },
+                "upgradePolicy": "[variables('poolUpgradePolicy')]",
                 "startTask": {
                     "commandLine": "powershell.exe pool-startup.ps1",
                     "environmentSettings": [
@@ -361,7 +372,7 @@
                         "imageReference": {
                             "publisher": "microsoftwindowsserver",
                             "offer": "windowsserver",
-                            "sku": "2025-datacenter-smalldisk-g2",
+                            "sku": "2025-datacenter-smalldisk",
                             "version": "latest"
                         },
                         "nodeAgentSkuId": "batch.node.windows amd64",
@@ -390,6 +401,7 @@
                         "resizeTimeout": "PT15M"
                     }
                 },
+                "upgradePolicy": "[variables('poolUpgradePolicy')]",
                 "startTask": {
                     "commandLine": "powershell.exe pool-startup.ps1",
                     "environmentSettings": [

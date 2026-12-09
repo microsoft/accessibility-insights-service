@@ -93,6 +93,59 @@ function checkIfPoolConfigOutdated() {
     if [[ ${poolConfigOutdated} == "true" ]]; then
         return
     fi
+
+    compareTemplateToDeployedPoolConfig "${poolId}"
+    if [[ ${poolConfigOutdated} == "true" ]]; then
+        return
+    fi
+}
+
+# The pool image and upgrade policy can be set only at pool creation time
+function compareTemplateToDeployedPoolConfig() {
+    local poolId=$1
+    local templateFilePath="${0%/*}/../templates/batch-account.template.json"
+    local expectedImageSku
+    local deployedConfig
+    local actualImageSku
+    local autoOSUpgradeEnabled
+
+    expectedImageSku=$(jq -r --arg poolId "${poolId}" '
+        (.variables | to_entries[] | select(.value == $poolId) | .key) as $poolNameVariable
+        | .resources[]
+        | select(.type == "Microsoft.Batch/batchAccounts/pools")
+        | select(.name | contains("variables(\u0027" + $poolNameVariable + "\u0027)"))
+        | .properties.deploymentConfiguration.virtualMachineConfiguration.imageReference.sku' "${templateFilePath}")
+
+    deployedConfig=$(
+        az resource show \
+            --resource-group "${resourceGroupName}" \
+            --namespace Microsoft.Batch \
+            --parent "batchAccounts/${batchAccountName}" \
+            --resource-type pools \
+            --name "${poolId}" \
+            --api-version 2024-02-01 \
+            --query "[properties.deploymentConfiguration.virtualMachineConfiguration.imageReference.sku, properties.upgradePolicy.automaticOSUpgradePolicy.enableAutomaticOSUpgrade]" \
+            -o tsv
+    )
+    actualImageSku=$(echo "${deployedConfig}" | sed -n '1p')
+    autoOSUpgradeEnabled=$(echo "${deployedConfig}" | sed -n '2p' | tr '[:upper:]' '[:lower:]')
+
+    if [[ -z ${expectedImageSku} ]]; then
+        echo "No image SKU found for Batch pool ${poolId} in template file ${templateFilePath}"
+    elif [[ $(echo "${expectedImageSku}" | tr '[:upper:]' '[:lower:]') != $(echo "${actualImageSku}" | tr '[:upper:]' '[:lower:]') ]]; then
+        echo "The image SKU for Batch pool ${poolId} must be updated from ${actualImageSku} to ${expectedImageSku}. Batch pool must be deleted to perform update."
+        poolConfigOutdated=true
+        return
+    else
+        echo "The template image SKU for Batch pool ${poolId} has no changes."
+    fi
+
+    if [[ ${autoOSUpgradeEnabled} != "true" ]]; then
+        echo "Automatic OS image upgrade is not enabled for Batch pool ${poolId}. Batch pool must be deleted to perform update."
+        poolConfigOutdated=true
+    else
+        echo "Automatic OS image upgrade is enabled for Batch pool ${poolId}."
+    fi
 }
 
 function checkPoolConfigs() {
