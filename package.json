@@ -92,7 +92,8 @@
         "basic-ftp": "6.2.1",
         "follow-redirects": "1.16.2",
         "cross-spawn": "7.1.2",
-        "@azure/identity@^4.13.1": "4.14.1"
+        "@azure/identity@^4.13.1": "4.14.1",
+        "node-gyp@npm:latest": "patch:node-gyp@npm%3A9.1.0#~/.yarn/patches/node-gyp-npm-9.1.0-2091059b31.patch"
     },
     "dependencies": {
         "accessibility-insights-report": "7.7.0"
